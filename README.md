@@ -1,17 +1,17 @@
 # Olá, eu sou Antonio Neto! 👋
 
-**Coordenador de TI | Programador Back-End | Python & PHP**
+**Coordenador de TI | Desenvolvedor Back-End | PHP · Python · Laravel · FastAPI**
 
-Trabalho na Prefeitura de Marituba (PA) liderando a equipe de TI, desenvolvendo sistemas internos e automatizando processos com Python e Laravel.
+Coordeno a infraestrutura de TI da Prefeitura de Marituba (PA), administro servidores Windows/Linux, redes MikroTik, virtualização com Proxmox e VMware, e desenvolvo sistemas internos com Laravel e Python.
 
 ---
 
 ## 🚀 Sobre mim
 
 - 🏛️ Coordenador de TI na **Prefeitura de Marituba**
-- 💻 Especialista em **Back-End** com PHP/Laravel e Python/FastAPI
-- ⚙️ Experiência em **infraestrutura de TI**, redes e servidores Linux
-- 🤖 Automação de processos com Python
+- 💻 Desenvolvimento Back-End com **PHP/Laravel** e **Python/FastAPI**
+- ⚙️ Infraestrutura: servidores, redes, VLANs, VPN, Active Directory, Zabbix, Grafana
+- 🐳 Docker, Proxmox, VMware e automação com scripts
 - 📍 Marituba, Pará, Brasil
 
 ---
@@ -26,8 +26,11 @@ Trabalho na Prefeitura de Marituba (PA) liderando a equipe de TI, desenvolvendo 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat&logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 
 ---
 
@@ -36,10 +39,10 @@ Trabalho na Prefeitura de Marituba (PA) liderando a equipe de TI, desenvolvendo 
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [sistema-pmm](https://github.com/at-n3tt0/sistema-pmm) | Plataforma de gestão para a Prefeitura de Marituba | Laravel, PHP |
+| [sigma-marituba](https://github.com/at-n3tt0/sigma-marituba) | Sistema Integrado de Gestão Municipal | Laravel, PHP |
+| [server-monitor](https://github.com/at-n3tt0/server-monitor) | Monitoramento de infraestrutura de TI | FastAPI, React, PostgreSQL, Docker |
 | [nexlicense](https://github.com/at-n3tt0/nexlicense) | Sistema de licenciamento com Mercado Pago | FastAPI, Docker |
-| [catalogo-e-commerce](https://github.com/at-n3tt0/catalogo-e-commerce) | Plataforma de e-commerce completa | FastAPI, React, PostgreSQL |
-| [lumigeo](https://github.com/at-n3tt0/lumigeo) | Gestão de iluminação pública com mapeamento | Go, Docker |
-| [monitoramento-zabbix-grafana](https://github.com/at-n3tt0/monitoramento-zabbix-grafana) | Stack de monitoramento de infraestrutura | Zabbix, Grafana, Docker |
+| [comcontrol](https://github.com/at-n3tt0/comcontrol) | Controle de estoque de equipamentos de TI | Laravel, PHP |
 | [escritorio-neto-ai](https://github.com/at-n3tt0/escritorio-neto-ai) | Sistema administrativo com IA integrada | Laravel, React, Node |
 
 ---
