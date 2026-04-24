@@ -1,22 +1,12 @@
-# Olá, eu sou Antonio Neto! 👋
+# Antonio Neto
 
-**Coordenador de TI | Desenvolvedor Back-End | PHP · Python · Laravel · FastAPI**
+Coordenador de TI na Prefeitura de Marituba (PA). No dia a dia cuido da infraestrutura — servidores, redes, virtualização — e desenvolvo os sistemas internos que a administração municipal usa.
 
-Atuo como Coordenador de TI na Prefeitura de Marituba, cuidando da infraestrutura, servidores e redes — e desenvolvendo os sistemas internos que dão suporte à administração municipal.
-
----
-
-## 🚀 Sobre mim
-
-- 🏛️ Coordenador de TI na **Prefeitura de Marituba**
-- 💻 Desenvolvimento Back-End com **PHP/Laravel** e **Python/FastAPI**
-- ⚙️ Infraestrutura: servidores, redes, VLANs, VPN, Active Directory, Zabbix, Grafana
-- 🐳 Docker, Proxmox, VMware e automação com scripts
-- 📍 Marituba, Pará, Brasil
+Gosto de resolver problemas reais com tecnologia, do nível de rede até o código da aplicação.
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+**Stack principal:**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
@@ -28,13 +18,12 @@ Atuo como Coordenador de TI na Prefeitura de Marituba, cuidando da infraestrutur
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC0000?style=flat&logo=zabbix&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 
 ---
 
-## 📌 Projetos em Destaque
+**Alguns projetos:**
 
 | Projeto | Descrição | Stack |
 |---|---|---|
@@ -47,14 +36,10 @@ Atuo como Coordenador de TI na Prefeitura de Marituba, cuidando da infraestrutur
 
 ---
 
-## 📊 GitHub Stats
-
 ![Antonio's GitHub Stats](https://github-readme-stats.vercel.app/api?username=at-n3tt0&show_icons=true&theme=dark&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=at-n3tt0&layout=compact&theme=dark&hide_border=true)
 
 ---
-
-## 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/at-netto/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/at-n3tt0)
