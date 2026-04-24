@@ -2,7 +2,7 @@
 
 **Coordenador de TI | Desenvolvedor Back-End | PHP · Python · Laravel · FastAPI**
 
-Coordeno a infraestrutura de TI da Prefeitura de Marituba (PA), administro servidores Windows/Linux, redes MikroTik, virtualização com Proxmox e VMware, e desenvolvo sistemas internos com Laravel e Python.
+Atuo como Coordenador de TI na Prefeitura de Marituba, cuidando da infraestrutura, servidores e redes — e desenvolvendo os sistemas internos que dão suporte à administração municipal.
 
 ---
 
